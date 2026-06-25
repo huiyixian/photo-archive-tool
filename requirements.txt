@@ -1,0 +1,6 @@
+gradio
+pillow
+numpy
+dlib
+face-recognition
+piexif
